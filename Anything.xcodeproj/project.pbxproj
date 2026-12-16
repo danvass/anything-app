@@ -1,0 +1,73 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  AA0000000000000000000001 = {
+   isa = PBXProject;
+   attributes = { BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1600; };
+   buildConfigurationList = AA0000000000000000000002;
+   compatibilityVersion = "Xcode 14.0";
+   developmentRegion = en;
+   knownRegions = (en, Base);
+   mainGroup = AA0000000000000000000003;
+   packageReferences = (AA0000000000000000000010);
+   productRefGroup = AA0000000000000000000004;
+   projectDirPath = "";
+   projectRoot = "";
+   targets = (AA0000000000000000000005);
+  };
+  AA0000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (AA0000000000000000000006,AA0000000000000000000007); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  AA0000000000000000000003 = {isa = PBXGroup; children = (AA0000000000000000000008, AA0000000000000000000009, AA0000000000000000000004); sourceTree = "<group>"; };
+  AA0000000000000000000004 = {isa = PBXGroup; children = (AA000000000000000000000A); name = Products; sourceTree = "<group>"; };
+  AA0000000000000000000005 = {
+   isa = PBXNativeTarget;
+   buildConfigurationList = AA000000000000000000000B;
+   buildPhases = (AA000000000000000000000C, AA000000000000000000000D);
+   buildRules = ();
+   dependencies = ();
+   name = Anything;
+   packageProductDependencies = (AA0000000000000000000011);
+   productName = Anything;
+   productReference = AA000000000000000000000A;
+   productType = "com.apple.product-type.application";
+  };
+  AA0000000000000000000006 = {isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; };
+  AA0000000000000000000007 = {isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; };
+  AA0000000000000000000008 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AnythingApp.swift; sourceTree = "<group>"; };
+  AA0000000000000000000009 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Editor.swift; sourceTree = "<group>"; };
+  AA000000000000000000000A = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Anything.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  AA000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (AA000000000000000000000E, AA000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  AA000000000000000000000C = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AA0000000000000000000012, AA0000000000000000000013); runOnlyForDeploymentPostprocessing = 0; };
+  AA000000000000000000000D = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (AA0000000000000000000014); runOnlyForDeploymentPostprocessing = 0; };
+  AA000000000000000000000E = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+    CODE_SIGN_STYLE = Automatic;
+    CURRENT_PROJECT_VERSION = 1;
+    GENERATE_INFOPLIST_FILE = YES;
+    INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+    MARKETING_VERSION = 0.1;
+    PRODUCT_BUNDLE_IDENTIFIER = app.anything.personal.pilot;
+    PRODUCT_NAME = "$(TARGET_NAME)";
+    TARGETED_DEVICE_FAMILY = 1;
+  }; };
+  AA000000000000000000000F = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+    CODE_SIGN_STYLE = Automatic;
+    CURRENT_PROJECT_VERSION = 1;
+    GENERATE_INFOPLIST_FILE = YES;
+    INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+    MARKETING_VERSION = 0.1;
+    PRODUCT_BUNDLE_IDENTIFIER = app.anything.personal.pilot;
+    PRODUCT_NAME = "$(TARGET_NAME)";
+    TARGETED_DEVICE_FAMILY = 1;
+  }; };
+  AA0000000000000000000010 = {isa = XCLocalSwiftPackageReference; relativePath = "."; };
+  AA0000000000000000000011 = {isa = XCSwiftPackageProductDependency; package = AA0000000000000000000010; productName = Composer; };
+  AA0000000000000000000012 = {isa = PBXBuildFile; fileRef = AA0000000000000000000008; };
+  AA0000000000000000000013 = {isa = PBXBuildFile; fileRef = AA0000000000000000000009; };
+  AA0000000000000000000014 = {isa = PBXBuildFile; productRef = AA0000000000000000000011; };
+ };
+ rootObject = AA0000000000000000000001;
+}
